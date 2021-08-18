@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, render_template, request, url_for, redirect, jsonify
 from flask_mysqldb import MySQL
 
